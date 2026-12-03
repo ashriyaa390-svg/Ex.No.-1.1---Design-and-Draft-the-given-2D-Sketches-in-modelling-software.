@@ -29,6 +29,7 @@ To sketch the given drawing with dimensions using fusion 360 tool.
 
 8.Draw a 40mm and 66mm diameter of circle in the origin and draw a circle of radius 6mm 
 on the 40mm circle. 
+
 9.Use circular patterns to draw more circles. In circular select the object and center point 
 and the number the circles as 6. 
 <img width="880" height="741" alt="image" src="https://github.com/user-attachments/assets/c9462271-1462-471b-867e-ef2ebba57436" />
