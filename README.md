@@ -72,6 +72,8 @@ respective dimensions.
 
 
 ## OUTPUT
+<img width="1062" height="702" alt="Screenshot 2026-11-17 175756" src="https://github.com/user-attachments/assets/08eccd9d-7dfa-43e8-b8ee-bd135bde34a7" />
+
 <img width="1138" height="783" alt="Screenshot 2026-10-12 213908" src="https://github.com/user-attachments/assets/2a7f484f-8c07-4640-b494-0dd641d550a1" />
 
 
