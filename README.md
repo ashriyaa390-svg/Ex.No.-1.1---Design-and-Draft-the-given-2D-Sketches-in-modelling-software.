@@ -35,28 +35,38 @@ and the number the circles as 6.
 <img width="880" height="741" alt="image" src="https://github.com/user-attachments/assets/c9462271-1462-471b-867e-ef2ebba57436" />
 
 10.Use the Trim option to get the curve shape. 
+
 <img width="630" height="402" alt="trim" src="https://github.com/user-attachments/assets/47a7906a-9712-4746-ac65-6052103e369e" />
 
 11.Draw an outer and inner circle of diameter 20mm and 10mm on the 50mm below the 
 origin. 
+
 12.Draw an outer and inner circle of diameter 32mm and 20mm on the 65mm above the 
-origin. 
+origin.
+
 13.Draw concentric circles of radius 7mm and 10mm on the 47mm apart from the y-axis 
 and  26mm apart from the x-axis. 
-14.Draw a circle of radius 64mm . 
+
+14.Draw a circle of radius 64mm.
+
 15.Using the Tangent option, tangent the 64mm radius circle with 66mm diameter circle 
-and tangent with 32 diameter circle. 
+and tangent with 32 diameter circle.
+
 16.Draw a 20mm radius circle and tangent it with 66mm diameter circle and 10mm radius 
 circle. 
+
 17.Draw a 10mm radius circle  and tangent it with 66mm diameter circle and 10mm radius 
-circle. 
+circle.
+
 18.Draw a 20mm radius circle  and tangent it with 66mm diameter circle and 20mm 
 diameter circle. 
+
 19.Use mirror option to mirror it to the other.Click the mirror option and then select the 
 objects and center line and mirror it. 
 <img width="627" height="843" alt="Screenshot 2026-12-03 114756" src="https://github.com/user-attachments/assets/220b265d-0840-43ef-85b9-1c54b21b93cf" />
 
 20.Trim the unwanted shapes and line. 
+
 21. After finishing the sketch use finish sketch option to finalize the sketch. 
 <img width="477" height="247" alt="finish sketch" src="https://github.com/user-attachments/assets/50a27e18-bdbb-472f-b77b-d7a5afad1cd3" />
 
@@ -67,6 +77,7 @@ objects and center line and mirror it.
 <img width="330" height="397" alt="draw" src="https://github.com/user-attachments/assets/4fe00293-fd1f-4b8b-9820-f355b2e21113" />
 
 24.Then select the manual and give ok. 
+
 25. Place the object in the center and mark the linear,radius and diameter using their 
 respective dimensions.
 
