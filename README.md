@@ -13,15 +13,15 @@ To sketch the given drawing with dimensions using fusion 360 tool.
   
 ## PROCEDURE
 
- 1.Open your fusion 360 tool. Select the “New part design”   
- 2.Open new file and then select create sketch icon 
+ 1.Open your fusion 360 tool. Select the “New part design”. 
+ 2.Open new file and then select create sketch icon.
  <img width="646" height="770" alt="create sketch" src="https://github.com/user-attachments/assets/dcfa441e-7137-4699-8a39-ebfb40bc0e22" />
 
  3.Select the plane for sketching. 
  4.Select the line to draw. 
 <img width="706" height="558" alt="line" src="https://github.com/user-attachments/assets/f3e36503-c49c-4d05-bd6d-d5083607277a" />
 
- 5.Draw a 65mm line from the origin.Then draw a line of 26mm  from origin and draw 
+ 5.Draw a 65mm line from the origin.Then draw a line of 26mm  from origin and draw.
 24mm line from the end of the 26mm line. 
 6.Draw another line of 47mm from the end of the 24mm line to the y-axis. 
 7.Select the circle from the create to draw. 
